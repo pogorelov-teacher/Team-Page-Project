@@ -25,7 +25,28 @@ header, footer {
     border-radius: 8px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.2);
     margin: 10px;
-    padding: 15px;
+    padding: 20px;
     width: 200px;
     text-align: center;
+}
+
+.card h2 {
+    color: #24577a;
+}
+
+.card img {
+    border: 2px solid #24577a;
+}
+
+.card ul {
+    text-align: left;
+}
+
+.card button {
+    padding: 6px 10px;
+    border: 1px solid #24577a;
+    border-radius: 4px;
+    background: #24577a;
+    color: #fff;
+    cursor: pointer;
 }

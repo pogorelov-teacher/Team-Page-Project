@@ -5,3 +5,8 @@ function showWelcomeMessage() {
 
 // Показ функции после загрузки странички
 window.onload = showWelcomeMessage;
+
+// Показывает навыки участника
+function showSkills() {
+    alert("Навыки участника: HTML, CSS, JavaScript");
+}
